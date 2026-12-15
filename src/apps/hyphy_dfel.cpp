@@ -40,6 +40,7 @@ void print_dfel_usage(const char* prog) {
     std::cout << Console::bold("Output & Performance Options:") << "\n"
               << "  " << Console::brand("--output, -o     ") << "  Output JSON filepath (default: <alignment>.dFEL.json)\n"
               << "  " << Console::brand("--html <file>    ") << "  Also write a self-contained interactive HTML report\n"
+              << "  " << Console::brand("--json-format <T>") << "  Output JSON schema: 'modern' (HyPhy 3.0, default) or 'legacy' (HyPhy 2.5)\n"
               << "  " << Console::brand("--modern-json    ") << "  Export HyPhy 3.0 Modern JSON schema (default)\n"
               << "  " << Console::brand("--legacy-json    ") << "  Export backward-compatible HyPhy 2.5 legacy JSON format\n"
               << "  " << Console::brand("--threads, -T    ") << "  Number of OpenMP worker threads (default: system auto)\n"
